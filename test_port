@@ -1,0 +1,6 @@
+import cv2
+
+rc_ip = "192.168.124.43"  # Your RC IP
+rtsp_url = f"rtsp://aaa:aaa@{rc_ip}:8554/streaming/live/1"
+cap = cv2.VideoCapture(rtsp_url)
+ret, frame = cap.read()
